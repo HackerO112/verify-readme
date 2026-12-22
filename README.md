@@ -120,3 +120,17 @@ Docs often show `import x` once, then omit it in later snippets. Two modes fix t
 *Your docs are lying to your users. VeriCode catches them in the act.*
 
 </div>
+
+---
+
+## 🆓 Free alternative to paid tools
+
+VeriCode is free to run locally. It replaces paid documentation platforms and CI checks for keeping Python examples working:
+
+| Paid tool | What people pay for | Free alternative in VeriCode |
+| :--- | :--- | :--- |
+| **ReadMe.com** | Paid API-documentation plans | Free freshness checks for Python code samples before you publish docs |
+| **Mintlify Pro** | Paid docs platform with advanced workflows | Free local scan that finds broken snippets against the latest packages |
+| **GitBook paid plans** | Subscription for hosted documentation | Free Markdown-friendly checker with no account or hosted lock-in |
+| **Document360** | Paid knowledge-base platform | Free reproducible virtualenv test runs and clear failure diagnostics |
+| **Archbee** | Paid docs workspace | Free standalone Streamlit check with import re-add and snippet chaining |
