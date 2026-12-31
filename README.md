@@ -1,24 +1,19 @@
-<div align="center">
+<img src=".github/readme-cover.svg" width="100%" alt="VeriCode — Do the examples still run?" />
 
-# 🔍 VeriCode
+[Getting Started](#guide-1)　·　[How It Works](#guide-2)　·　[Caveats](#guide-3)
 
-### *Automated freshness checking for Python code examples in documentation.*
+# VeriCode
 
-[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
-[![Streamlit](https://img.shields.io/badge/UI-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+VeriCode extracts Python snippets, resolves their dependencies and reports which examples still run. Use trusted code only. A Python virtual environment separates packages but does not sandbox code execution.
 
-**Paste a URL. Get a freshness report. Sleep well.**
+> **Read failures carefully**  
+> A missing file or an example that expects earlier setup can fail even when the documented API still works. Check the traceback before editing the docs.
 
-VeriCode scrapes docs for Python snippets, spins up a throwaway virtualenv with the
-**latest** versions of every third-party package, runs each snippet, and tells you
-exactly what broke — and why.
-
-[Getting Started](#-getting-started) · [How It Works](#-how-it-works) · [Caveats](#-caveats)
-
-</div>
+<sub>I built this project with substantial help from AI tools, from early design through code and revisions.</sub>
 
 ---
+
+<a name="guide-1"></a>
 
 ## 🚀 Getting Started
 
@@ -30,6 +25,8 @@ streamlit run app.py
 That's it. A browser tab opens. Drop in a URL. Watch the magic.
 
 ---
+
+<a name="guide-2"></a>
 
 ## ⚙️ How It Works
 
@@ -64,7 +61,7 @@ That's it. A browser tab opens. Drop in a URL. Watch the magic.
 | `cv2` | `opencv-python` |
 | `sklearn` | `scikit-learn` |
 | `yaml` | `PyYAML` |
-| … | [full map](#) |
+
 
 - Stdlib imports are ignored entirely.
 - `pip install` lines found on the page are used as a secondary signal.
@@ -101,6 +98,8 @@ Docs often show `import x` once, then omit it in later snippets. Two modes fix t
 | **Chain snippets** | Runs all earlier snippets as setup before the current one — thorough but slower |
 
 ---
+
+<a name="guide-3"></a>
 
 ## ⚠️ Caveats
 
