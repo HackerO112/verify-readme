@@ -1,6 +1,6 @@
 <img src=".github/readme-cover.svg" width="100%" alt="VeriCode — Do the examples still run?" />
 
-[Getting Started](#guide-1)　·　[How It Works](#guide-2)　·　[Caveats](#guide-3)
+[Visual tour](#tour)　·　[Getting Started](#guide-1)　·　[How It Works](#guide-2)　·　[Caveats](#guide-3)
 
 # VeriCode
 
@@ -12,6 +12,18 @@ VeriCode extracts Python snippets, resolves their dependencies and reports which
 <sub>I built this project with substantial help from AI tools, from early design through code and revisions.</sub>
 
 ---
+
+<a name="tour"></a>
+
+## Inspect a documentation example
+
+<a href=".github/walkthrough.jpg"><img src=".github/walkthrough.jpg" width="100%" alt="VeriCode showing the scan controls and detected Python examples." /></a>
+
+<sub>Streamlit screenshot with a local sample HTML page. The example URL is a placeholder and the scan did not execute code.</sub>
+
+1. Enter a trusted documentation URL and select **Scan page**.
+2. Expand each result to inspect its code and dependencies.
+3. Verify only the snippets you trust, then review failures and export the report.
 
 <a name="guide-1"></a>
 
